@@ -1,0 +1,27 @@
+{
+  "name": "make-the-perfect-drink",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A cozy 3D ice puzzle game: twist the tray, pop the ice, plop it in the glass.",
+  "author": "Jenish Dhanani (https://github.com/Jenish-Dhanani)",
+  "homepage": "https://github.com/Jenish-Dhanani/Make-The-Perfect-Drink",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Jenish-Dhanani/Make-The-Perfect-Drink.git"
+  },
+  "type": "module",
+  "scripts": {
+    "build": "esbuild src/main.ts --bundle --format=esm --target=es2022 --alias:@pillowfort/web-kit/audio=./vendor/web-kit/audio.ts --alias:@pillowfort/web-kit/platform=./vendor/web-kit/platform.ts --external:three --external:three/addons/* --external:@dimforge/rapier3d-compat --outfile=dist/bundle.js",
+    "dev": "npm run build -- --servedir=. --watch",
+    "typecheck": "tsc"
+  },
+  "dependencies": {
+    "@dimforge/rapier3d-compat": "0.21.0",
+    "three": "0.186.1"
+  },
+  "devDependencies": {
+    "@types/three": "0.188.0",
+    "esbuild": "0.28.2",
+    "typescript": "7.1.2"
+  }
+}

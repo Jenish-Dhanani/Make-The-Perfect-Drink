@@ -1,0 +1,7 @@
+* text=auto
+dist/** linguist-generated=true
+*.webp binary
+*.mp3 binary
+*.ttf binary
+*.mp4 binary
+*.png binary
